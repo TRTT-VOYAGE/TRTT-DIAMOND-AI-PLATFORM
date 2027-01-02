@@ -69,6 +69,7 @@ jobs:
         run: |
           node --check assets/app.js
           node --check assets/iqra-reader.js
+          node --check assets/iqra-gate.js
           node --check service-worker.js
           node --check assets/workflow-engine.js
           node --check assets/workflow-studio.js

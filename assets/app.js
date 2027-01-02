@@ -39,7 +39,7 @@ function save(){localStorage.setItem(KEY,JSON.stringify(data))}
 function subjectName(id){return data.subjects.find(x=>x.id===id)?.name||'বিষয়'}
 function packageName(id){return data.packages.find(x=>x.id===id)?.name||'কোনো প্যাকেজ নেই'}
 function demoNote(){return '<div class="notice"><b>Demo data, not real user data</b> · Original design by TRTT VOYAGE</div>'}
-function go(name){page=name;if(name==='iqra')window.dispatchEvent(new Event('iqra:open'));$$('.page').forEach(x=>x.classList.toggle('active',x.id==='page-'+name));$$('[data-page]').forEach(x=>x.classList.toggle('active',x.dataset.page===name));if(name==='home')renderHome();if(name==='bank')renderBank();if(name==='exams')renderExams();if(name==='progress')renderProgress();if(name==='profile')renderProfile();if(name==='admin')renderAdmin();window.scrollTo({top:0,behavior:'smooth'})}
+function go(name){page=name;if(name==='iqra')window.dispatchEvent(new Event('iqra:gate:open'));$$('.page').forEach(x=>x.classList.toggle('active',x.id==='page-'+name));$$('[data-page]').forEach(x=>x.classList.toggle('active',x.dataset.page===name));if(name==='home')renderHome();if(name==='bank')renderBank();if(name==='exams')renderExams();if(name==='progress')renderProgress();if(name==='profile')renderProfile();if(name==='admin')renderAdmin();window.scrollTo({top:0,behavior:'smooth'})}
 function shell(){return}
 function renderHome(){
 const cats=data.categories.map((c,i)=>'<button class="card cat-card" data-category="'+esc(c)+'"><span class="glyph">'+esc(['BCS','৳','প্রা','শি','১১–২০','ভর্তি'][i%6])+'</span><span><strong>'+esc(c)+'</strong><small>বিষয় ও অধ্যায় দেখুন</small></span></button>').join('');

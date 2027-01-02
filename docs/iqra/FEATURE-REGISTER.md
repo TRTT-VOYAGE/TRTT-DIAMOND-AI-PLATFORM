@@ -25,4 +25,4 @@ PR-pending means records are proposed in an open review and are not merged, read
 
 | `IQRA-OFFLINE-001` | `IQRA-OFFLINE-001-WP01` | Free PWA reader: 114 Surahs / 6,236 Tanzil ayahs available offline | Offline Mode | PR #298 MERGED 2027-01-02; merge commit `dbcae4fd346e645625aee0e3b47ae9efcec10fdc`; verification false |
 
-| `IQRA-0014` | `IQRA-0014-WP01` | IQRA — THE QURAN (4) + ONE AYAH (26): two-tier Quran-wide and per-Ayah study framework | `IQRA-MASTER-001` | PR #299 OPEN / DRAFT / UNMERGED; Mother #53 mirror NOT SYNCHRONIZED / DEFERRED (protected; untouched) |
+| `IQRA-0014` | `IQRA-0014-WP01` | IQRA — THE QURAN (4) + ONE AYAH (26): two-tier Quran-wide and per-Ayah study framework | `IQRA-MASTER-001` | PR #299 MERGED 2027-01-02; merge commit `98dd715b165abf663af7fa0eb62861a702ff8ecb` (design only; no Quran verification). PR #300 OPEN / DRAFT / UNMERGED (first Gate implementation). Mother #53 mirror remains NOT SYNCHRONIZED / DEFERRED (protected; no write/comment/branch/file action). |

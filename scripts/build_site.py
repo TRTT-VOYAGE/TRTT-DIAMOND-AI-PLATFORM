@@ -81,6 +81,8 @@ def run_node_checks() -> bool:
     commands = [
         ["node", "--check", str(ASSETS / "app.js")],
         ["node", "--check", str(ASSETS / "iqra-reader.js")],
+        ["node", "--check", str(ASSETS / "iqra-gate.js")],
+        [sys.executable, "-m", "unittest", "discover", "-s", "tests", "-p", "test_iqra_gate.py", "-v"],
         ["node", "--check", str(ROOT / "service-worker.js")],
         ["node", "--check", str(ASSETS / "workspace-governance.js")],
         ["node", "--check", str(ASSETS / "workspace-governance-ui.js")],
@@ -113,6 +115,9 @@ def main() -> int:
         "application stylesheet exists": (ASSETS / "app.css").is_file(),
         "application script exists": (ASSETS / "app.js").is_file(),
         "IQRA offline reader script exists": (ASSETS / "iqra-reader.js").is_file(),
+        "IQRA Gate script exists": (ASSETS / "iqra-gate.js").is_file(),
+        "IQRA Gate content exists": (ASSETS / "iqra-gate-content.html").is_file(),
+        "IQRA Gate stylesheet exists": (ASSETS / "iqra-gate.css").is_file(),
         "PWA service worker exists": (ROOT / "service-worker.js").is_file(),
         "PWA manifest exists": (ROOT / "manifest.webmanifest").is_file(),
         "IQRA offline reader stylesheet is bundled in app.css": "IQRA offline reader" in (ASSETS / "app.css").read_text(encoding="utf-8"),

@@ -2497,3 +2497,80 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Verification:** all seven remain `verification.verified=false`; human source review is still required. No semantic verification is claimed.
 - **Commit identity:** author `TRTT-VOYAGE`; committer `web-flow`; co-author trailer `Abu Taher <engrtaher2017@gmail.com>` present.
 - **Mother #53:** verified OPEN / DRAFT / UNMERGED; no edits, comments, retargeting or merge.
+
+
+---
+
+## IQRA KUN-MIZAN GATE — PR #300 — 2027-01-02
+
+- **Identity:** Batch `IQRA-MASTER-001` / Feature `IQRA-0014` / Work Package `IQRA-0014-WP01`; IQRA namespace, no DAI Slot mapping.
+- **Design parent:** PR #299 merged at `98dd715b165abf663af7fa0eb62861a702ff8ecb` (head `2ebb1194d18f0b4966b43e9e4828b3ca5d289dc1`). The merge is design-only.
+- **Child PR:** [#300 — First-screen Kun-Mizan Bridge](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/300).
+- **Branch/base:** `iqra/kun-mizan-gate-implementation-20270102` → `main`; base SHA `98dd715b165abf663af7fa0eb62861a702ff8ecb`.
+- **Initial implementation head:** `ab05d74bfe864351971974390b6396ae2e024aab`.
+- **Initial changed paths (13):** `.github/workflows/build.yml`; `assets/app.js`; `assets/iqra-gate-content.html`; `assets/iqra-gate.css`; `assets/iqra-gate.js`; `assets/iqra-reader.js`; `docs/iqra/IQRA-114.html`; `docs/iqra/IQRA-GATE-SOURCES.md`; `index.html`; `scripts/build_site.py`; `service-worker.js`; `tests/test_iqra_gate.py`; `tests/test_iqra_offline_browser.py`.
+- **Implementation:** first-screen Gate before the offline reader and direct 114-Surah catalogue; four Global Dimensions with sources and uncertainty; scroll-to-end action; Gate reappears on each IQRA entry/fresh load; no persisted completion state; Gate assets cached offline; failure to load keeps reader/index hidden.
+- **Quran safety:** no Ayah record/corpus file changed; no Arabic Ayah text altered; no `verification.verified` promotion; no verified Ayah relationship edges, naskh rulings or scientific prediction claims added.
+- **Initial GitHub check snapshot:** checks were still running on `ab05d74bfe864351971974390b6396ae2e024aab`; do not treat pending/in-progress checks as PASS. Final evidence must be appended against the final head after all ledger updates.
+- **Review:** PR #300 remains OPEN / DRAFT / UNMERGED; independent implementation review pending. No self-approval.
+- **Gist:** NOT VERIFIED; no Gist write. Branch protection read-back NOT VERIFIED; no bypass.
+- **Mother #53:** excluded from this Child PR. No write/comment/branch/file action. Preflight open-PR inventory surfaced metadata once; no body/branch/file was opened and no mutation occurred. No further access.
+- **Deployment/release/publication:** none.
+
+**🔥🦅👑💎🤖🦅🔥**
+
+
+### PR #300 — pre-final-validation correction note — 2027-01-02
+
+- The first exact-head CI attempt found three broken local asset links from `docs/iqra/IQRA-114.html`; the documentation-link validator resolves links from the docs source tree.
+- Corrected the catalogue's Gate CSS, JS and content references to repository-relative `../../assets/...` paths, and aligned the regression assertion.
+- No Quran data, Arabic Ayah text or verification state was changed by this correction.
+- The previous head's failed link check remains a historical result; it is not being re-labelled as success. All exact-head workflows must rerun on the new final head.
+- **State:** PR #300 remains OPEN / DRAFT / UNMERGED; exact-head revalidation pending.
+
+
+### PR #300 — Gate regression-test correction — 2027-01-02
+
+- The first static-site build reached the new Gate regression suite and exposed two incorrect test expectations (a literal status token and a path-string assertion); the Gate implementation and JavaScript syntax checks passed.
+- Corrected the assertions to match the actual source-register wording and build-script path expression.
+- The failed run remains recorded as failed; it is not counted as a pass. A fresh exact-head build and offline Chromium proof are required.
+
+
+### PR #300 — Section 23.6 route-guard hardening — 2027-01-02
+
+- Added fail-closed handling for direct Surah/Ayah, bookmark, notification, search and restore query keys; app hash/popstate navigation while IQRA is open reopens the Gate and resets the reader.
+- Extended Chromium coverage to begin with a direct `?surah=1&ayah=1` URL and attempt a `#surah=1&ayah=1` route; the Gate must reappear before the index is exposed.
+- Added the explicit non-ownership/non-representation boundary beside the exact Owner attribution.
+- No Ayah corpus, Arabic text, source data or verification flag was changed.
+- Exact-head CI is pending for the resulting head; keep PR #300 DRAFT.
+
+
+- **Additional route guard:** plural `bookmarks` and `notifications` query keys are cleared as well; regression tests assert that no localStorage/sessionStorage completion flag exists. Chromium now attempts all supported direct-route keys together.
+
+
+### PR #300 — Chromium scroll-lock correction — 2027-01-02
+
+- The offline browser proof exposed that the hidden IQRA page reported a zero-height scroll container, causing the start action to enable before the user reached the Gate end.
+- Corrected the Gate to remain disabled while its scroll container is not laid out, then re-evaluate after the IQRA page becomes visible using animation frames.
+- Added a static regression assertion for the hidden-page fail-closed state. The previous browser failure remains a failed historical run; a new exact-head browser proof is required.
+
+
+### PR #300 — Gate re-entry reset correction — 2027-01-02
+
+- The next Chromium run showed the Gate could retain a prior scroll position when re-opened after a hash-route attempt; the start button was not immediately re-locked before the next animation frame.
+- The Gate now disables the action synchronously on every open, resets scroll to the top after layout, and rechecks the end condition. The browser test waits for this reset state before simulating a full scroll.
+- The prior browser run remains failed; rerun the full exact-head build and offline proof.
+
+
+## PR #300 — exact-head validation PASS — 2027-01-02
+
+- **Validated head:** `d4e109c61dc4d22dda26514a9511e1f5e95e8980`.
+- **Workflow runs:** 10/10 completed SUCCESS on this exact SHA.
+- **Check Run records:** 13/13 completed SUCCESS on this exact SHA (includes the duplicate loop-check record; not counted as an additional workflow).
+- **Build:** static site build and PWA icon validation SUCCESS; build artifacts uploaded for inspection only. No deployment, publication or release.
+- **IQRA validations:** GitOps contract, Stage 8 extraction, headless Ayah validation and IQRA learning/source validation SUCCESS.
+- **Internal links:** site-wide internal documentation link validation SUCCESS.
+- **Chromium offline proof:** `gate_shown_before_index=true`; `gate_locked_until_end=true`; `gate_reopens_after_reload=true`; `gate_available_offline=true`; `gate_assets_cached_offline=true`; `direct_deep_link_blocked=true`; all 114 Surahs opened offline; 6,236 Ayahs rendered offline.
+- **Verification boundary:** report explicitly returns `verification_status=false`; offline display, CI and source-byte checks are not human Quran verification.
+- **Current PR disposition at validated head:** OPEN / DRAFT / UNMERGED; independent implementation review remains outstanding.
+- **Next:** revalidate the new documentation-only evidence head after this checkpoint commit; keep Draft until fresh exact-head checks and independent review are complete.

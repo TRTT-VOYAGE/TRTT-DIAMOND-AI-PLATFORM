@@ -1,5 +1,16 @@
 # IQRA — New Chat Handover
 
+
+## Latest verified state — 2027-01-02
+
+- PR #299 (Kun-Mizan / IQRA Master Blueprint design) is **MERGED**. Merge commit: `98dd715b165abf663af7fa0eb62861a702ff8ecb`. This is a design merge, not Gate runtime verification or Quran-content verification.
+- PR #300 — [first-screen Kun-Mizan Gate](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/300) — is **OPEN / DRAFT / UNMERGED** on `iqra/kun-mizan-gate-implementation-20270102`.
+- Work identity: Batch `IQRA-MASTER-001` / Feature `IQRA-0014` / Work Package `IQRA-0014-WP01`; IQRA namespace remains independent of DAI Slots.
+- The Gate presents the four Global Dimensions with sources and uncertainty labels. No Quran Ayah text/corpus or verification flag is changed.
+- Exact-head CI and implementation review must be rechecked against the current PR head before any promotion or merge. No deployment/release is authorized.
+- Gist read-back is NOT VERIFIED; no Gist write was attempted. Mother #53 remains excluded from the work.
+
+
 ## Read first
 1. `IQRA.md` — initiative intent and boundaries.
 2. `docs/iqra/GITOPS.md` — branch, PR, CI, merge and growth law.

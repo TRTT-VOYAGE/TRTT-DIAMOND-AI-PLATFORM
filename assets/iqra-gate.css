@@ -1,0 +1,31 @@
+.iqra-gate{max-width:980px;margin:0 auto 24px;color:var(--ink,#17171b)}
+.iqra-gate-header{padding:clamp(20px,4vw,34px);border-radius:20px;background:#17171b;color:#fff;margin-bottom:14px}
+.iqra-gate-header h1{margin:8px 0 12px;color:#fff}
+.iqra-gate-header p:last-child{color:#e0e0e5;max-width:760px}
+.iqra-gate-eyebrow{font-size:.68rem;letter-spacing:.14em;font-weight:900;color:#f0b4bc}
+.iqra-gate-scroll{max-height:min(68vh,760px);overflow-y:auto;overscroll-behavior:contain;scroll-behavior:smooth;border:1px solid var(--line,#e7e7eb);border-radius:17px;padding:12px;background:#fafafd}
+.iqra-gate-card{background:#fff;border:1px solid var(--line,#e7e7eb);border-radius:14px;padding:clamp(15px,3vw,22px);margin-bottom:11px}
+.iqra-gate-card h2{font-size:1.12rem;margin:10px 0}
+.iqra-gate-card p,.iqra-gate-card li{font-size:.88rem;line-height:1.75;color:#38383f}
+.iqra-gate-card p+p{margin-top:9px}
+.iqra-gate-card ul{padding-inline-start:22px;margin:8px 0 0}
+.iqra-gate-card li+li{margin-top:7px}
+.iqra-gate-card a,.iqra-gate-source-note a{color:#8f1728;text-decoration:underline;text-underline-offset:2px}
+.iqra-gate-card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.iqra-gate-number{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#fff0f2;color:#8f1728;font-weight:950}
+.iqra-gate-state{font-size:.62rem;font-weight:900;letter-spacing:.06em;color:#686873}
+.iqra-gate-evidence{padding:10px 12px;border-left:3px solid #b51f32;background:#fff8f9;border-radius:7px}
+.iqra-gate-caveat{padding:10px 12px;border-left:3px solid #9a7a3a;background:#fffaf0;border-radius:7px}
+.iqra-gate-adab{background:#fffdf8}
+.iqra-gate-attribution{padding:18px;border:1px solid #e8c8a7;border-radius:14px;background:#fffaf3;margin-top:12px}
+.iqra-gate-attribution p:first-child{font-weight:750;line-height:1.8}
+.iqra-gate-source-note{font-size:.76rem;color:#666;margin-top:8px}
+.iqra-gate-footer{display:grid;gap:10px;justify-items:center;text-align:center;padding:15px 6px}
+.iqra-gate-footer [role=status]{font-size:.8rem;color:#62626a}
+.iqra-gate-start{border:0;border-radius:12px;padding:13px 22px;background:#b51f32;color:#fff;font-weight:900;min-height:48px}
+.iqra-gate-start:disabled{opacity:.42;cursor:not-allowed}
+.iqra-gate-disclaimer{font-size:.7rem;color:#707078}
+.iqra-gate-error{padding:20px;border:1px solid #b51f32;border-radius:14px;background:#fff0f2;color:#8f1728}
+.iqra-gate-error p{margin-top:8px}
+@media(max-width:620px){.iqra-gate-scroll{max-height:65vh;padding:8px}.iqra-gate-card{padding:14px}.iqra-gate-state{font-size:.56rem}}
+@media(prefers-reduced-motion:reduce){.iqra-gate-scroll{scroll-behavior:auto}}

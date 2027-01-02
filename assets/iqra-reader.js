@@ -114,5 +114,14 @@
       .catch(() => { status.textContent = "এই browser-এ offline caching চালু করা যায়নি।"; });
   }
   setStatus();
-  if (document.querySelector("#page-iqra")?.classList.contains("active")) openReader();
+  function resetReader() {
+    state.currentSurah = null;
+    list.replaceChildren();
+    search.value = "";
+    $("#iqra-reader-empty").hidden = false;
+    $("#iqra-reader-content").hidden = true;
+    window.__IQRA_OPENED_SURAH__ = null;
+  }
+  window.addEventListener("iqra:reset", resetReader);
+
 })();

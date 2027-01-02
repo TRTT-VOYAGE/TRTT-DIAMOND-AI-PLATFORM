@@ -4,6 +4,7 @@ const PRECACHE_URLS = [
   "./", "./index.html", "./manifest.webmanifest",
   "./assets/icons/iqra-icon-192.svg", "./assets/icons/iqra-icon-512.svg",
   "./assets/app.css", "./assets/app.js",
+  "./assets/iqra-gate.css", "./assets/iqra-gate.js", "./assets/iqra-gate-content.html",
   "./assets/workflow-studio.css", "./assets/ecosystem-portal.css",
   "./assets/workflow-engine.js", "./assets/workflow-studio.js",
   "./assets/iqra-reader.js", "./assets/TRTT-DIAMOND-LOGO-01.png",
